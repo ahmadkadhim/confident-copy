@@ -18,3 +18,7 @@ git clone https://github.com/ahmadkadhim/confident-copy ~/.claude/skills/confide
 ```
 
 Claude loads the skill when you ask for landing pages, headlines, bios, case studies, cold emails or pitches. You can also type `/confident-copy`.
+
+## Licence
+
+[MIT](LICENSE)
